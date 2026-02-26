@@ -1,0 +1,11 @@
+name: BlockfadePlugin
+version: '1.0-SNAPSHOT'
+main: com.buildify365.blockfadePlugin.BlockfadePlugin
+api-version: '1.21'
+authors: [ buildify365 ]
+website: buildify365.com
+
+commands:
+  blockfade:
+    description: Toggle block fade feature
+    usage: /blockfade <on|off>
